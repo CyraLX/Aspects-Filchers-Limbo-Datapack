@@ -1,0 +1,7 @@
+{
+    "type": "minecraft:sequence",
+    "sequence": [
+        "filched:limbo/base_block",
+        "filched:limbo/liquid_floor"
+    ]
+}
